@@ -35,9 +35,13 @@ En conclusión, la implementación y configuración de redes de área local (LAN
 
 # Referencias
 [1] DigitalWorld, “Configurar enrutamiento Inter-VLAN (router-on-a-stick) en Cisco Packet Tracer 2022”, YouTube, 2022. [Online]- Disponible en: https://www.youtube.com/watch?v=woNlA96ohH8 [Accessed: Mar. 27, 2024]
+
 [2] IBM, “Redes de área local virtuales (VLAN)”, 2021. [Online]. Disponible en: https://www.ibm.com/docs/es/aix/7.1?topic=cards-virtual-local-area-networks [Accessed: Mar. 30, 2024]
+
 [3] Mastering IT, "Como crear VLANs en Switches Cisco y conectar computadoras VLANs", YouTube, 2021. [En línea]. Disponible en: https://www.youtube.com/watch?v=QpZcjk01vUY [Accessed: Mar. 26, 2024]
+
 [4] L. Oliveira, “¿Qué es una LAN? Una aproximación a las redes locales”, 2023. [Online]. Disponible en: https://nordvpn.com/es/blog/que-es-una-red-lan/ [Accessed: Mar. 30, 2024]
+
 [5] R. Gomez, "CCNA: uso y configuracion de la vlan nativa y sin uso", YouTube, 2020. [En línea]. Disponible en: https://www.youtube.com/watch?v=cBX_PZLLvMk [Accessed: Mar. 26, 2024]
 
 
