@@ -8,10 +8,11 @@ Las VLAN permiten segmentar una red LAN física en múltiples redes lógicas ind
 
 Después de entender toda la complejidad y la importancia de las redes LAN y el uso de VALN en estas, llevamos a cabo el laboratorio donde se tenía que hacer el montaje de una red LAN para una universidad que necesitaría tres subreds para los departamentos de Tecnología, Marketing y Tesorería, la simulación se realizó en Cisco Packet Tracer. Se llevó a cabo los pasos necesarios para la configuración de los switches y el router, al igual que la creación de las VLAN. Y, por último, se verifico la comunicación dentro de cada VLAN y entre VLAN.
 
-# PROCEDIMIENTO
+# Procedimiento
 Para este laboratorio se usó una sala de redes a la que previamente se la había realizado el cableado estructurado entre racks y de los Copper Wall Mounts al Main Wiring Closet. Después se montaron los dispositivos requeridos con el tipo de topología solicitada para el laboratorio, se consideraron los puertos de conexión de cada uno de los dispositivos.
 
 ![image](https://github.com/jpvj2005/ProyectoRedes2/assets/128490642/33975b66-c7ad-458d-b878-da4782323988)
+
 Figura 1. Diagrama de topología de red LAN 
 
 Tras realizar el montaje de la topología, se realizó la configuración básica de los switches, para esto se conecta un cable de consola del puerto RS 232 de cualquiera de los computadores al puerto de consola del switch que se va a configurar. Esta configuración consta de poner el nombre a cada switch como aparece en la topología, brindarle una contraseña al modo privilegiado, darle una dirección IP y una Subnet Mask, para esto se tuvo en cuenta la Tabla 1 del laboratorio, donde indica la dirección de IP, las máscaras de subred y el default Gateway de los dispositivos implementados en el montaje. Como se ve a continuación.
@@ -26,13 +27,13 @@ Tras configurar los ordenadores y los switches con la información presentada, s
 
 Después de configurar en cada router cada una de las VLAN se hizo una prueba de comunicación entre dispositivos pertenecientes a la misma VLAN con el comando ping, y funcionó. Después de esto, se intentó hacer comunicación entre dispositivos pertenecientes a VLAN diferentes y falló, así que se procedió a revisar que era lo que estaba mal, después de múltiples intentos se logró solucionar el problema, esta solución se explica en el siguiente inciso.
 
-# DESAFIOS
+# Desafíos
 Uno de los desafíos más grandes que enfrentamos al llevar el laboratorio a cabo, fue establecer y garantizar la conectividad entre las diversas VLAN creadas. El configurar adecuadamente los routers y switches para el enrutamiento inter-VLAN representó un desafío técnico significativo. Intentamos con varios métodos que se nos ocurrían al discutirlos en grupo, pero ninguno resulto ser efectivo. Para poder solucionar este problema, después de una investigación sobre el tema encontramos que debíamos configurar subinterfaces en el router para cada una de las VLAN [1]. Permitiendo al router reconocer y enrutar el tráfico entre las inter-VLAN de manera adecuada. Con estas configuraciones, logramos que los dispositivos pertenecientes a diferentes VLAN pudieran comunicarse, esto se verificó usando el comando ping y probando que cada uno de los dispositivos se comunicara con los demás y esta comunicación fuera exitosa.
 
-# CONCLUSIÓN
+# Conclusión
 En conclusión, la implementación y configuración de redes de área local (LAN) con el uso de Virtual LANs (VLANs) son elementos esenciales para mejorar la eficiencia, seguridad y administración de una infraestructura de red. Durante el laboratorio realizado en Cisco Packet Tracer, basado en nuestra actividad previa de refuerzo #2.3, se evidenció la importancia de comprender y aplicar adecuadamente los conceptos de VLAN para garantizar una conectividad óptima entre dispositivos en diferentes segmentos de red.
 
-# REFERENCIAS
+# Referencias
 [1] DigitalWorld, “Configurar enrutamiento Inter-VLAN (router-on-a-stick) en Cisco Packet Tracer 2022”, YouTube, 2022. [Online]- Disponible en: https://www.youtube.com/watch?v=woNlA96ohH8 [Accessed: Mar. 27, 2024]
 [2] IBM, “Redes de área local virtuales (VLAN)”, 2021. [Online]. Disponible en: https://www.ibm.com/docs/es/aix/7.1?topic=cards-virtual-local-area-networks [Accessed: Mar. 30, 2024]
 [3] Mastering IT, "Como crear VLANs en Switches Cisco y conectar computadoras VLANs", YouTube, 2021. [En línea]. Disponible en: https://www.youtube.com/watch?v=QpZcjk01vUY [Accessed: Mar. 26, 2024]
