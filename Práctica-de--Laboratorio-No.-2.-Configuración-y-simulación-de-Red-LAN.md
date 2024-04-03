@@ -46,6 +46,9 @@ En conclusión, la implementación y configuración de redes de área local (LAN
 
 [5] R. Gomez, "CCNA: uso y configuracion de la vlan nativa y sin uso", YouTube, 2020. [En línea]. Disponible en: https://www.youtube.com/watch?v=cBX_PZLLvMk [Accessed: Mar. 26, 2024]
 
+[6] NetTel Academyhttps, "Cómo configurar TELNET en Packet Tracer", YouTube, 2020. Disponible en https://youtu.be/zeUAApMvXog?list=TLPQMDMwNDIwMjSHPO8EpIZTMA [Accessed: Abr. 2, 2024]
+
+
 
 
 
