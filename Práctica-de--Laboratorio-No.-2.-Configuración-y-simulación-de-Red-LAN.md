@@ -32,6 +32,32 @@ Uno de los desafíos más grandes que enfrentamos al llevar el laboratorio a cab
 
 Tambien encontramos problemas al momento de hacer Telnet de un PC, porque no se le había asignado una dirección IP a las VLAN en los switches ni en el router, y no se estaba teniendo en cuenta que cada PC solo puede acceder al switch por medio de la VLAN con el que esta conectado. Esto se solucionó haciendo una investigación para poder enteder el problema y entender cuales eran los pasos para poder hacer Telnet. 
 
+Documentacion de reuniones de grupo 
+
+ 
+
+#Primera Reunión (virtual): 
+
+Fecha: [28/03/24] 
+
+Duración: [Aproximadamente 3 - 4 horas] 
+
+En nuestra primera reunión de grupo, revisamos la actividad previa que habíamos completado y la complementamos realizando las conexiones necesarias, incluidas aquellas entre racks. Además de crear la topología de red requerida, procedimos con la configuración de los PCs, asignando direcciones IP, máscaras de subred y VLANs correspondientes. También configuramos los switches y verificamos la conectividad entre los PCs dentro de la misma VLAN. Sin embargo, lo mas tardado fue establecer conexiones inter-VLAN para permitir la comunicación entre los PCs de diferentes VLANs. 
+
+Tras discutir en grupo y llevar a cabo una investigación, descubrimos que la solución era configurar el router y crear subinterfaces para cada VLAN, garantizando así la interconexión deseada. Finalmente, logramos implementar esta solución con éxito y nos aseguramos de probarlo con el comando “ping” seguida de la direccion  a la que queremos ver su conexion, con este resultado dimos por concluida la reunión de ese día. 
+
+ 
+
+#Segunda Reunión (virtual): 
+
+Fecha: [02/04/24] 
+
+Duración: [Aproximadamente 2 – 3 horas] 
+
+Para el segundo día de reunión, teníamos planeado grabar el video correspondiente a la actividad. Sin embargo antes de proceder, nos aseguramos de revisar detenidamente la guía para verificar si había algún paso adicional que debíamos realizar. Durante esta revisión, identificamos que faltaba configurar la conexión Telnet. Esta configuración era crucial para establecer una comunicación bidireccional entre dispositivos a través de la red y acceder a la interfaz de línea de comandos (CLI) de otros dispositivos de red, como el router y los switches en este caso, para configurar, administrar y monitorear su funcionamiento. 
+
+Una vez completada esta configuración, procedimos a verificar su funcionamiento utilizando el comando "telnet" y también otra cosa importante que nos hacia falta era identificar cuál era el puente raíz en nuestra topología de red. Después de confirmar que todos los elementos estaban correctamente configurados y funcionando según lo esperado, procedimos a grabar el video explicando este laboratorio. 
+
 # Conclusión
 En conclusión, la implementación y configuración de redes de área local (LAN) con el uso de Virtual LANs (VLANs) son elementos esenciales para mejorar la eficiencia, seguridad y administración de una infraestructura de red. Durante el laboratorio realizado en Cisco Packet Tracer, basado en nuestra actividad previa de refuerzo #2.3, se evidenció la importancia de comprender y aplicar adecuadamente los conceptos de VLAN para garantizar una conectividad óptima entre dispositivos en diferentes segmentos de red.
 
