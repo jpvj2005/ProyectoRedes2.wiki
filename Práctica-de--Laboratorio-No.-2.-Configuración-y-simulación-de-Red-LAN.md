@@ -38,7 +38,7 @@ Tambien encontramos problemas al momento de hacer Telnet de un PC, porque no se 
 
  
 
-**Primera Reunión (virtual): **
+** Primera Reunión (virtual): **
 
 Fecha: [28/03/24] 
 
@@ -50,7 +50,7 @@ Tras discutir en grupo y llevar a cabo una investigación, descubrimos que la so
 
  
 
-**Segunda Reunión (virtual): **
+** Segunda Reunión (virtual): **
 
 Fecha: [02/04/24] 
 
