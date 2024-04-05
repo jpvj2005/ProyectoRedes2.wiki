@@ -32,7 +32,9 @@ Uno de los desafíos más grandes que enfrentamos al llevar el laboratorio a cab
 
 Tambien encontramos problemas al momento de hacer Telnet de un PC, porque no se le había asignado una dirección IP a las VLAN en los switches ni en el router, y no se estaba teniendo en cuenta que cada PC solo puede acceder al switch por medio de la VLAN con el que esta conectado. Esto se solucionó haciendo una investigación para poder enteder el problema y entender cuales eran los pasos para poder hacer Telnet. 
 
-Documentacion de reuniones de grupo 
+
+
+# Documentacion de reuniones de grupo 
 
  
 
